@@ -84,5 +84,6 @@ for (let i = 0; i < accordionBtn.length; i++) {
     this.classList.toggle('active');
 
   });
+  
 
 }
